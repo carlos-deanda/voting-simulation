@@ -1,0 +1,2517 @@
+{
+ "eventos": [
+  {
+   "t": 1,
+   "accion": "llega_forma",
+   "votante": 1,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    1
+   ],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 1,
+   "accion": "inicia_verificacion",
+   "votante": 1,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 2,
+   "accion": "llega_forma",
+   "votante": 2,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    2
+   ],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 2,
+   "accion": "inicia_verificacion",
+   "votante": 2,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 4,
+   "accion": "llega_forma",
+   "votante": 3,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    3
+   ],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 4,
+   "accion": "inicia_verificacion",
+   "votante": 3,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 5,
+   "accion": "llega_forma",
+   "votante": 4,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    4
+   ],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 7,
+   "accion": "llega_forma",
+   "votante": 5,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    4,
+    5
+   ],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 8,
+   "accion": "llega_forma",
+   "votante": 6,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    4,
+    5,
+    6
+   ],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 8,
+   "accion": "fin_verificacion",
+   "votante": 1,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    4,
+    5,
+    6
+   ],
+   "filaMampara": [
+    1
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 8,
+   "accion": "inicia_verificacion",
+   "votante": 4,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    5,
+    6
+   ],
+   "filaMampara": [
+    1
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 8,
+   "accion": "inicia_mampara",
+   "votante": 1,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    5,
+    6
+   ],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 8,
+   "accion": "fin_verificacion",
+   "votante": 2,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    5,
+    6
+   ],
+   "filaMampara": [
+    2
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 8,
+   "accion": "inicia_verificacion",
+   "votante": 5,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    6
+   ],
+   "filaMampara": [
+    2
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 8,
+   "accion": "inicia_mampara",
+   "votante": 2,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    6
+   ],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 9,
+   "accion": "llega_forma",
+   "votante": 7,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    6,
+    7
+   ],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 9,
+   "accion": "fin_verificacion",
+   "votante": 3,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    6,
+    7
+   ],
+   "filaMampara": [
+    3
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 9,
+   "accion": "inicia_verificacion",
+   "votante": 6,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    7
+   ],
+   "filaMampara": [
+    3
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 11,
+   "accion": "llega_forma",
+   "votante": 8,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    7,
+    8
+   ],
+   "filaMampara": [
+    3
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 12,
+   "accion": "fin_verificacion",
+   "votante": 4,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    7,
+    8
+   ],
+   "filaMampara": [
+    3,
+    4
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 12,
+   "accion": "inicia_verificacion",
+   "votante": 7,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    8
+   ],
+   "filaMampara": [
+    3,
+    4
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 13,
+   "accion": "llega_preferente",
+   "votante": 9,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    9,
+    8
+   ],
+   "filaMampara": [
+    3,
+    4
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 14,
+   "accion": "llega_preferente",
+   "votante": 10,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    9,
+    10,
+    8
+   ],
+   "filaMampara": [
+    3,
+    4
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 14,
+   "accion": "fin_verificacion",
+   "votante": 5,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    9,
+    10,
+    8
+   ],
+   "filaMampara": [
+    3,
+    4,
+    5
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 14,
+   "accion": "inicia_verificacion",
+   "votante": 9,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    10,
+    8
+   ],
+   "filaMampara": [
+    3,
+    4,
+    5
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 14,
+   "accion": "camina_urna",
+   "votante": 2,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    10,
+    8
+   ],
+   "filaMampara": [
+    3,
+    4,
+    5
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 14,
+   "accion": "inicia_mampara",
+   "votante": 3,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    10,
+    8
+   ],
+   "filaMampara": [
+    4,
+    5
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 14,
+   "accion": "fin_verificacion",
+   "votante": 6,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    10,
+    8
+   ],
+   "filaMampara": [
+    4,
+    5,
+    6
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 14,
+   "accion": "inicia_verificacion",
+   "votante": 10,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    8
+   ],
+   "filaMampara": [
+    4,
+    5,
+    6
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 15,
+   "accion": "fin_verificacion",
+   "votante": 7,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    8
+   ],
+   "filaMampara": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 15,
+   "accion": "inicia_verificacion",
+   "votante": 8,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 15,
+   "accion": "deposita",
+   "votante": 2,
+   "recurso": -1,
+   "extra": 1,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 15,
+   "accion": "sale",
+   "votante": 2,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 16,
+   "accion": "llega_forma",
+   "votante": 11,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    11
+   ],
+   "filaMampara": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 17,
+   "accion": "llega_forma",
+   "votante": 12,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    11,
+    12
+   ],
+   "filaMampara": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 17,
+   "accion": "camina_urna",
+   "votante": 1,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    11,
+    12
+   ],
+   "filaMampara": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 17,
+   "accion": "inicia_mampara",
+   "votante": 4,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    11,
+    12
+   ],
+   "filaMampara": [
+    5,
+    6,
+    7
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 18,
+   "accion": "llega_forma",
+   "votante": 13,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    11,
+    12,
+    13
+   ],
+   "filaMampara": [
+    5,
+    6,
+    7
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 18,
+   "accion": "robo",
+   "votante": -1,
+   "recurso": -1,
+   "extra": 1,
+   "preferente": false,
+   "filaVerificacion": [
+    11,
+    12,
+    13
+   ],
+   "filaMampara": [
+    5,
+    6,
+    7
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 18,
+   "accion": "espera_urna",
+   "votante": 1,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    11,
+    12,
+    13
+   ],
+   "filaMampara": [
+    5,
+    6,
+    7
+   ],
+   "filaUrna": [
+    1
+   ]
+  },
+  {
+   "t": 20,
+   "accion": "abandona",
+   "votante": 14,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    11,
+    12,
+    13
+   ],
+   "filaMampara": [
+    5,
+    6,
+    7
+   ],
+   "filaUrna": [
+    1
+   ]
+  },
+  {
+   "t": 20,
+   "accion": "camina_urna",
+   "votante": 3,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    11,
+    12,
+    13
+   ],
+   "filaMampara": [
+    5,
+    6,
+    7
+   ],
+   "filaUrna": [
+    1
+   ]
+  },
+  {
+   "t": 20,
+   "accion": "inicia_mampara",
+   "votante": 5,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    11,
+    12,
+    13
+   ],
+   "filaMampara": [
+    6,
+    7
+   ],
+   "filaUrna": [
+    1
+   ]
+  },
+  {
+   "t": 21,
+   "accion": "fin_verificacion",
+   "votante": 9,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    11,
+    12,
+    13
+   ],
+   "filaMampara": [
+    6,
+    7,
+    9
+   ],
+   "filaUrna": [
+    1
+   ]
+  },
+  {
+   "t": 21,
+   "accion": "inicia_verificacion",
+   "votante": 11,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    12,
+    13
+   ],
+   "filaMampara": [
+    6,
+    7,
+    9
+   ],
+   "filaUrna": [
+    1
+   ]
+  },
+  {
+   "t": 21,
+   "accion": "fin_verificacion",
+   "votante": 10,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    12,
+    13
+   ],
+   "filaMampara": [
+    6,
+    7,
+    9,
+    10
+   ],
+   "filaUrna": [
+    1
+   ]
+  },
+  {
+   "t": 21,
+   "accion": "inicia_verificacion",
+   "votante": 12,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    13
+   ],
+   "filaMampara": [
+    6,
+    7,
+    9,
+    10
+   ],
+   "filaUrna": [
+    1
+   ]
+  },
+  {
+   "t": 21,
+   "accion": "fin_verificacion",
+   "votante": 8,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    13
+   ],
+   "filaMampara": [
+    6,
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1
+   ]
+  },
+  {
+   "t": 21,
+   "accion": "inicia_verificacion",
+   "votante": 13,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    6,
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1
+   ]
+  },
+  {
+   "t": 21,
+   "accion": "espera_urna",
+   "votante": 3,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    6,
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": 22,
+   "accion": "llega_forma",
+   "votante": 15,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15
+   ],
+   "filaMampara": [
+    6,
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": 23,
+   "accion": "llega_forma",
+   "votante": 16,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16
+   ],
+   "filaMampara": [
+    6,
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": 23,
+   "accion": "camina_urna",
+   "votante": 4,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16
+   ],
+   "filaMampara": [
+    6,
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": 23,
+   "accion": "inicia_mampara",
+   "votante": 6,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1,
+    3
+   ]
+  },
+  {
+   "t": 24,
+   "accion": "espera_urna",
+   "votante": 4,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "t": 25,
+   "accion": "llega_forma",
+   "votante": 17,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16,
+    17
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "t": 26,
+   "accion": "llega_forma",
+   "votante": 18,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "t": 26,
+   "accion": "urna_repuesta",
+   "votante": -1,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "t": 26,
+   "accion": "deposita",
+   "votante": 1,
+   "recurso": -1,
+   "extra": 1,
+   "preferente": true,
+   "filaVerificacion": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    3,
+    4
+   ]
+  },
+  {
+   "t": 26,
+   "accion": "sale",
+   "votante": 1,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    3,
+    4
+   ]
+  },
+  {
+   "t": 26,
+   "accion": "deposita",
+   "votante": 3,
+   "recurso": -1,
+   "extra": 2,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    4
+   ]
+  },
+  {
+   "t": 26,
+   "accion": "sale",
+   "votante": 3,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": [
+    4
+   ]
+  },
+  {
+   "t": 26,
+   "accion": "deposita",
+   "votante": 4,
+   "recurso": -1,
+   "extra": 3,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 26,
+   "accion": "sale",
+   "votante": 4,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 26,
+   "accion": "fin_verificacion",
+   "votante": 12,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    15,
+    16,
+    17,
+    18
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8,
+    12
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 26,
+   "accion": "inicia_verificacion",
+   "votante": 15,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    16,
+    17,
+    18
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8,
+    12
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 27,
+   "accion": "llega_forma",
+   "votante": 19,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8,
+    12
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 27,
+   "accion": "camina_urna",
+   "votante": 5,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "filaMampara": [
+    7,
+    9,
+    10,
+    8,
+    12
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 27,
+   "accion": "inicia_mampara",
+   "votante": 7,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "filaMampara": [
+    9,
+    10,
+    8,
+    12
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 27,
+   "accion": "fin_verificacion",
+   "votante": 11,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "filaMampara": [
+    9,
+    10,
+    8,
+    12,
+    11
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 27,
+   "accion": "inicia_verificacion",
+   "votante": 16,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    17,
+    18,
+    19
+   ],
+   "filaMampara": [
+    9,
+    10,
+    8,
+    12,
+    11
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 28,
+   "accion": "fin_verificacion",
+   "votante": 13,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    17,
+    18,
+    19
+   ],
+   "filaMampara": [
+    9,
+    10,
+    8,
+    12,
+    11,
+    13
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 28,
+   "accion": "inicia_verificacion",
+   "votante": 17,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    18,
+    19
+   ],
+   "filaMampara": [
+    9,
+    10,
+    8,
+    12,
+    11,
+    13
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 28,
+   "accion": "deposita",
+   "votante": 5,
+   "recurso": -1,
+   "extra": 4,
+   "preferente": false,
+   "filaVerificacion": [
+    18,
+    19
+   ],
+   "filaMampara": [
+    9,
+    10,
+    8,
+    12,
+    11,
+    13
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 28,
+   "accion": "sale",
+   "votante": 5,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    18,
+    19
+   ],
+   "filaMampara": [
+    9,
+    10,
+    8,
+    12,
+    11,
+    13
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 29,
+   "accion": "llega_preferente",
+   "votante": 20,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    20,
+    18,
+    19
+   ],
+   "filaMampara": [
+    9,
+    10,
+    8,
+    12,
+    11,
+    13
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 30,
+   "accion": "camina_urna",
+   "votante": 6,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    20,
+    18,
+    19
+   ],
+   "filaMampara": [
+    9,
+    10,
+    8,
+    12,
+    11,
+    13
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 30,
+   "accion": "inicia_mampara",
+   "votante": 9,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    20,
+    18,
+    19
+   ],
+   "filaMampara": [
+    10,
+    8,
+    12,
+    11,
+    13
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 31,
+   "accion": "fin_verificacion",
+   "votante": 15,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    20,
+    18,
+    19
+   ],
+   "filaMampara": [
+    10,
+    8,
+    12,
+    11,
+    13,
+    15
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 31,
+   "accion": "inicia_verificacion",
+   "votante": 20,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    18,
+    19
+   ],
+   "filaMampara": [
+    10,
+    8,
+    12,
+    11,
+    13,
+    15
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 31,
+   "accion": "deposita",
+   "votante": 6,
+   "recurso": -1,
+   "extra": 5,
+   "preferente": false,
+   "filaVerificacion": [
+    18,
+    19
+   ],
+   "filaMampara": [
+    10,
+    8,
+    12,
+    11,
+    13,
+    15
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 31,
+   "accion": "sale",
+   "votante": 6,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    18,
+    19
+   ],
+   "filaMampara": [
+    10,
+    8,
+    12,
+    11,
+    13,
+    15
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 32,
+   "accion": "camina_urna",
+   "votante": 7,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    18,
+    19
+   ],
+   "filaMampara": [
+    10,
+    8,
+    12,
+    11,
+    13,
+    15
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 32,
+   "accion": "inicia_mampara",
+   "votante": 10,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [
+    18,
+    19
+   ],
+   "filaMampara": [
+    8,
+    12,
+    11,
+    13,
+    15
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 32,
+   "accion": "fin_verificacion",
+   "votante": 16,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    18,
+    19
+   ],
+   "filaMampara": [
+    8,
+    12,
+    11,
+    13,
+    15,
+    16
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 32,
+   "accion": "inicia_verificacion",
+   "votante": 18,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    19
+   ],
+   "filaMampara": [
+    8,
+    12,
+    11,
+    13,
+    15,
+    16
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 32,
+   "accion": "fin_verificacion",
+   "votante": 17,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [
+    19
+   ],
+   "filaMampara": [
+    8,
+    12,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 32,
+   "accion": "inicia_verificacion",
+   "votante": 19,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    8,
+    12,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 33,
+   "accion": "camina_urna",
+   "votante": 9,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [
+    8,
+    12,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 33,
+   "accion": "inicia_mampara",
+   "votante": 8,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    12,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 33,
+   "accion": "deposita",
+   "votante": 7,
+   "recurso": -1,
+   "extra": 6,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    12,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 33,
+   "accion": "sale",
+   "votante": 7,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    12,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 34,
+   "accion": "deposita",
+   "votante": 9,
+   "recurso": -1,
+   "extra": 7,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [
+    12,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 34,
+   "accion": "sale",
+   "votante": 9,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [
+    12,
+    11,
+    13,
+    15,
+    16,
+    17
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 35,
+   "accion": "fin_verificacion",
+   "votante": 18,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    12,
+    11,
+    13,
+    15,
+    16,
+    17,
+    18
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 36,
+   "accion": "fin_verificacion",
+   "votante": 20,
+   "recurso": 2,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [
+    12,
+    11,
+    13,
+    15,
+    16,
+    17,
+    18,
+    20
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 38,
+   "accion": "fin_verificacion",
+   "votante": 19,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    12,
+    11,
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 39,
+   "accion": "camina_urna",
+   "votante": 10,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [
+    12,
+    11,
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 39,
+   "accion": "inicia_mampara",
+   "votante": 12,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    11,
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 39,
+   "accion": "camina_urna",
+   "votante": 8,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    11,
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 39,
+   "accion": "inicia_mampara",
+   "votante": 11,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 40,
+   "accion": "deposita",
+   "votante": 10,
+   "recurso": -1,
+   "extra": 8,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 40,
+   "accion": "sale",
+   "votante": 10,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 40,
+   "accion": "deposita",
+   "votante": 8,
+   "recurso": -1,
+   "extra": 9,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 40,
+   "accion": "sale",
+   "votante": 8,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 43,
+   "accion": "camina_urna",
+   "votante": 11,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    13,
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 43,
+   "accion": "inicia_mampara",
+   "votante": 13,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 44,
+   "accion": "deposita",
+   "votante": 11,
+   "recurso": -1,
+   "extra": 10,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 44,
+   "accion": "sale",
+   "votante": 11,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 48,
+   "accion": "camina_urna",
+   "votante": 12,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    15,
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 48,
+   "accion": "inicia_mampara",
+   "votante": 15,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 49,
+   "accion": "camina_urna",
+   "votante": 13,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    16,
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 49,
+   "accion": "inicia_mampara",
+   "votante": 16,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 49,
+   "accion": "deposita",
+   "votante": 12,
+   "recurso": -1,
+   "extra": 11,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 49,
+   "accion": "sale",
+   "votante": 12,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 50,
+   "accion": "deposita",
+   "votante": 13,
+   "recurso": -1,
+   "extra": 12,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 50,
+   "accion": "sale",
+   "votante": 13,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 53,
+   "accion": "camina_urna",
+   "votante": 15,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    17,
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 53,
+   "accion": "inicia_mampara",
+   "votante": 17,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 54,
+   "accion": "deposita",
+   "votante": 15,
+   "recurso": -1,
+   "extra": 13,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 54,
+   "accion": "sale",
+   "votante": 15,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 56,
+   "accion": "camina_urna",
+   "votante": 16,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    18,
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 56,
+   "accion": "inicia_mampara",
+   "votante": 18,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 57,
+   "accion": "deposita",
+   "votante": 16,
+   "recurso": -1,
+   "extra": 14,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 57,
+   "accion": "sale",
+   "votante": 16,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 58,
+   "accion": "camina_urna",
+   "votante": 17,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    20,
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 58,
+   "accion": "inicia_mampara",
+   "votante": 20,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 59,
+   "accion": "deposita",
+   "votante": 17,
+   "recurso": -1,
+   "extra": 15,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 59,
+   "accion": "sale",
+   "votante": 17,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 65,
+   "accion": "camina_urna",
+   "votante": 18,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [
+    19
+   ],
+   "filaUrna": []
+  },
+  {
+   "t": 65,
+   "accion": "inicia_mampara",
+   "votante": 19,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 65,
+   "accion": "camina_urna",
+   "votante": 20,
+   "recurso": 1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 66,
+   "accion": "deposita",
+   "votante": 18,
+   "recurso": -1,
+   "extra": 16,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 66,
+   "accion": "sale",
+   "votante": 18,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 66,
+   "accion": "deposita",
+   "votante": 20,
+   "recurso": -1,
+   "extra": 17,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 66,
+   "accion": "sale",
+   "votante": 20,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": true,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 74,
+   "accion": "camina_urna",
+   "votante": 19,
+   "recurso": 0,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 75,
+   "accion": "deposita",
+   "votante": 19,
+   "recurso": -1,
+   "extra": 18,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  },
+  {
+   "t": 75,
+   "accion": "sale",
+   "votante": 19,
+   "recurso": -1,
+   "extra": 0,
+   "preferente": false,
+   "filaVerificacion": [],
+   "filaMampara": [],
+   "filaUrna": []
+  }
+ ],
+ "resumen": {
+  "partidos": [
+   "PAN",
+   "PRI",
+   "PVEM",
+   "PT",
+   "MC",
+   "MORENA",
+   "Nulo"
+  ],
+  "votos": [
+   3,
+   3,
+   1,
+   4,
+   4,
+   2,
+   1
+  ],
+  "totalVotantes": 20,
+  "finalizaron": 19,
+  "abandonaron": 1,
+  "votosRobados": 1,
+  "promedio": 28.53
+ }
+}
