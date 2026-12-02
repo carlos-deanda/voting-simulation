@@ -6,7 +6,7 @@ using System;
 [Serializable]
 public class EventoSimulacion
 {
-    public int t;                 // minuto de la jornada
+    public float t;               // minuto de la jornada (continuo: llegadas Poisson)
     public string accion;         // llega_forma, inicia_verificacion, robo, ...
     public int votante;           // id del votante (-1 si no aplica)
     public int recurso;           // verificador / mampara (0, 1, 2) o -1

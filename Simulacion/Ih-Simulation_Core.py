@@ -19,6 +19,18 @@ N = 20
 SEMILLA = 1
 random.seed(SEMILLA)
 
+# ---------------------------------------------------------------------------
+# PROCESO DE LLEGADAS: PROCESO DE POISSON
+# Las llegadas son independientes entre si y no tienen memoria (que alguien
+# acabe de llegar no cambia cuando llega el siguiente). Bajo esos supuestos,
+# el numero de llegadas en un intervalo de duracion dt sigue
+#     P(K = k) = (lambda*dt)^k * e^(-lambda*dt) / k!      (Poisson)
+# y el tiempo entre dos llegadas consecutivas sigue
+#     f(x) = lambda * e^(-lambda*x),  x >= 0              (Exponencial)
+# con media 1/lambda. Por eso las llegadas se generan con expovariate.
+# ---------------------------------------------------------------------------
+LAMBDA_LLEGADAS = 1 / 1.5  # votantes por minuto (1 llegada cada 1.5 min en promedio)
+
 PARTIDOS = ["PAN", "PRI", "PVEM", "PT", "MC", "MORENA"]
 
 # Recursos: True significa disponible.
@@ -100,6 +112,9 @@ class Votante:
 def nuevo_evento(tiempo, tipo, votante=None, recurso=-1):
     global contador
     contador += 1
+    # Las llegadas son tiempos continuos; se redondea a centesimas de minuto
+    # para evitar ruido de punto flotante en la bitacora.
+    tiempo = round(tiempo, 2)
     # El contador resuelve empates de tiempo sin comparar objetos Votante.
     heapq.heappush(eventos, (tiempo, contador, tipo, votante, recurso))
 
@@ -112,7 +127,7 @@ def llegada_votante(votante, t):
     if votante.decidir_formarse(personas_en_fila) == "Abandonar":
         votante.estado = "Abandonó"
         votante.salida = t
-        print(f"{t:3} | Votante {votante.id:02d} abandona la casilla")
+        print(f"{t:7.2f} | Votante {votante.id:02d} abandona la casilla")
         registrar(t, "abandona", votante)
         return
 
@@ -127,11 +142,11 @@ def llegada_votante(votante, t):
             len(fila_verificacion),
         )
         fila_verificacion.insert(posicion, votante)
-        print(f"{t:3} | Votante {votante.id:02d} solicita pase preferente")
+        print(f"{t:7.2f} | Votante {votante.id:02d} solicita pase preferente")
         registrar(t, "llega_preferente", votante)
     else:
         fila_verificacion.append(votante)
-        print(f"{t:3} | Votante {votante.id:02d} se forma")
+        print(f"{t:7.2f} | Votante {votante.id:02d} se forma")
         registrar(t, "llega_forma", votante)
 
     verificar(t)
@@ -145,7 +160,7 @@ def verificar(t):
             votante.estado = "Verificando"
             duracion = random.randint(2, 7)
             nuevo_evento(t + duracion, "Verificar", votante, i)
-            print(f"{t:3} | Votante {votante.id:02d} inicia verificación {i + 1}")
+            print(f"{t:7.2f} | Votante {votante.id:02d} inicia verificación {i + 1}")
             registrar(t, "inicia_verificacion", votante, i)
 
 
@@ -158,7 +173,7 @@ def mampara(t):
             votante.voto = votante.decidir_voto()
             duracion = random.randint(3, 9)
             nuevo_evento(t + duracion, "Mampara", votante, i)
-            print(f"{t:3} | Votante {votante.id:02d} inicia mampara {i + 1}")
+            print(f"{t:7.2f} | Votante {votante.id:02d} inicia mampara {i + 1}")
             registrar(t, "inicia_mampara", votante, i)
 
 
@@ -167,13 +182,13 @@ def depositar(votante, t):
     if not urna_disponible:
         votante.estado = "Esperando urna"
         fila_urna.append(votante)
-        print(f"{t:3} | Votante {votante.id:02d} espera reposición de urna")
+        print(f"{t:7.2f} | Votante {votante.id:02d} espera reposición de urna")
         registrar(t, "espera_urna", votante)
         return
 
     votos_en_urna.append(votante.voto)
     votos_depositados += 1
-    print(f"{t:3} | Votante {votante.id:02d} deposita su boleta")
+    print(f"{t:7.2f} | Votante {votante.id:02d} deposita su boleta")
     registrar(t, "deposita", votante, extra=len(votos_en_urna))
     salir(votante, t)
 
@@ -184,7 +199,7 @@ def robo_urna(t):
     perdidos = len(votos_en_urna)
     votos_robados += perdidos
     votos_en_urna.clear()
-    print(f"{t:3} | ROBO DE URNA: {perdidos} votos perdidos")
+    print(f"{t:7.2f} | ROBO DE URNA: {perdidos} votos perdidos")
     registrar(t, "robo", extra=perdidos)
     nuevo_evento(t + random.randint(5, 10), "Urna repuesta")
 
@@ -192,7 +207,7 @@ def robo_urna(t):
 def reponer_urna(t):
     global urna_disponible
     urna_disponible = True
-    print(f"{t:3} | Funcionarios reponen la urna")
+    print(f"{t:7.2f} | Funcionarios reponen la urna")
     registrar(t, "urna_repuesta")
     while fila_urna:
         depositar(fila_urna.popleft(), t)
@@ -201,19 +216,22 @@ def reponer_urna(t):
 def salir(votante, t):
     votante.estado = "Finalizado"
     votante.salida = t
-    print(f"{t:3} | Votante {votante.id:02d} sale de la casilla")
+    print(f"{t:7.2f} | Votante {votante.id:02d} sale de la casilla")
     registrar(t, "sale", votante)
 
 
-# Llegadas relativamente cercanas para mostrar filas y la decision preferente.
+# Llegadas segun un proceso de Poisson: tiempos entre llegadas ~ Exponencial(lambda).
 votantes = [Votante(i + 1) for i in range(N)]
-tiempo_llegada = 0
+tiempo_llegada = 0.0
+entre_llegadas = []
 for votante in votantes:
-    tiempo_llegada += random.randint(1, 2)
+    delta = random.expovariate(LAMBDA_LLEGADAS)
+    entre_llegadas.append(delta)
+    tiempo_llegada += delta
     nuevo_evento(tiempo_llegada, "Llegada", votante)
 
 # UNICO evento externo. La reposicion es consecuencia del robo.
-nuevo_evento(random.randint(15, tiempo_llegada + 10), "Robo")
+nuevo_evento(random.uniform(15, tiempo_llegada + 10), "Robo")
 
 # El reloj avanza al siguiente evento de heapq, sin iterar minuto por minuto.
 while eventos:
@@ -255,7 +273,7 @@ promedio = (
 print("\nRESULTADOS")
 for votante in votantes:
     duracion = votante.salida - votante.llegada
-    print(f"Votante {votante.id:02d}: {duracion} minutos ({votante.estado})")
+    print(f"Votante {votante.id:02d}: {duracion:.2f} minutos ({votante.estado})")
 
 print(f"\nVotantes totales: {N}")
 print(f"Finalizaron: {len(finalizados)}")
@@ -263,6 +281,8 @@ print(f"Abandonaron: {len(abandonaron)}")
 print(f"Participación: {len(finalizados) / N * 100:.1f}%")
 print(f"Solicitudes de pase preferente: {preferencias_solicitadas}")
 print(f"Tiempo promedio de quienes votaron: {promedio:.2f} minutos")
+print(f"Tiempo medio entre llegadas: {sum(entre_llegadas) / N:.2f} min "
+      f"(teorico 1/lambda = {1 / LAMBDA_LLEGADAS:.2f} min)")
 
 print("\nESCRUTINIO")
 conteo = Counter(votos_en_urna)
